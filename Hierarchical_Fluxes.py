@@ -2,7 +2,7 @@
 """
 Created on Tue Jul  8 19:36:16 2025
 
-@author: rkahncle
+@author: 
 """
 
 import cobra
@@ -383,3 +383,4 @@ df_cleaned.columns
 
 sns.clustermap(df_cleaned)
 plt.show()
+
